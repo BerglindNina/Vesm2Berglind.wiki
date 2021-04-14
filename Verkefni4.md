@@ -1,4 +1,4 @@
-# Verkefni 4 - Svarblað
+## # Verkefni 4 - Svarblað
 
 Smelltu á Raw hér fyrir ofan og afritaðu svo textann í wiki síðuna þína fyrir verkefni 4.
 
@@ -70,7 +70,7 @@ void loop() {
 
 ## 4.3. DC Motors (1%)
 
-- [Hlekkur á myndband]()
+- [Hlekkur á myndband](https://scontent.xx.fbcdn.net/v/t1.15752-9/173550707_1418718821804573_3550298960471066799_n.jpg?_nc_cat=103&ccb=1-3&_nc_sid=58c789&_nc_ohc=Bc1NM7CcSgkAX9gG8db&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=505b4a218f9952e5e1412674bd48d7d3&oe=609E49F5)
 ```c
 
 int motorPin = 5;
