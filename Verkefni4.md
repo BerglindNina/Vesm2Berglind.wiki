@@ -7,9 +7,9 @@ Smelltu á Raw hér fyrir ofan og afritaðu svo textann í wiki síðuna þína 
 1. Hver er munurinn á rafhlöðu og rafþétti?
     - Svar: Rafþéttir hleður í sig auka rafmagni frá rafhlöðunni og sendir það frá sér þegar raflaðan gefur ekki eins mikin rafmagn frá sér svo straumurinn er alltaf jafnur
 1. Hvað gerir transistor?
-   - Svar:
+   - Svar: Hægt er að nota Transistor til að stjórna flæði rafstraums þar sem lítið magn af straumi í Base, stýrir stærri straumi milli Collector og Emitter. Þeir geta verið notaðir til að magna upp veikt merki, sem sveiflujöfnun eða sem rofa.
 2. Hvað heita lappirnar á transistor?
-   - Svar:
+   - Svar: emitter (e), base(b) og collector(c)
 
 ---
 
@@ -63,10 +63,9 @@ void loop() {
 ```
 
 1. Afhverju er heppilegt að nota rafþéttir með servo motor?
-    - Svar:
+    - Svar: Því mótorinn tekur inn skilaboð um snúnig með rafmagni og ef það fer að hökta þá fær hann röng skilaboð
 2. Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?
-    - Svar:
-
+    - Svar: Hann sníst 90 gráður
 ---
 
 ## 4.3. DC Motors (1%)
@@ -99,21 +98,20 @@ void loop()
 ```
 
 1. Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
-   - Svar:
+   - Svar: PWM pinnin getur sent út mismunandi upplýsingar í gegnum þessa þinna og þá getur maður stjórnað því hvaða afli mótorinn er á
 2. Afhverju þurfum við að nota viðnám, transistor og diode með DC mótor í _Lesson 13. DC Motors_?
-   - Svar:
+   - Svar: Dc Mótorinn þarf meira afl en Arduino ræður við að framleiða og getur það eiðilagt hann. Þetta er gert til að magna upp strauminn en á sama tíma að eiðileggja Arduino ekki
 3. Hvernig er stýrimótor (e. servo motor) ólíkur hefðbundnum DC mótor?
-   - Svar:
+   - Svar: stýrimótor er nákvæmari en DC en ræður ekki við neina þyngd sem DC mótorin getur.
 
 ---
 
 ## 4.4. H-Bridge (1%)
 
 1. Hvað er hægt að gera með L293D?
-   - Svar:
+   - Svar: L293D er 16 pinna "Motor Driver IC" sem getur stjórnað setti af tveimur DC mótorum samtímis í hvaða átt sem er. L293D er hannaður til að veita tvíátta drifstrauma allt að 600 mA (á rás) við spennu frá 4,5 V til 36 V (á pinna 8). Þú getur notað það til að stjórna litlum rafmótorum (leikmótorum)
 2. Hver er munurinn á L293 or L293D?
-   - Svar:
-
+   - Svar: L293 er hönnuð til að gefa tvíátta drifstrauma með styrk allt að 1 A á voltstraum frá 4,5 Volt til 36 Volt. L293S er hannað til að veita tvíátta drifstraum upp að 600-mA á voltastyrknum frá 4,5 Volt til 36 Volt
 ---
 
 ## 4.5. DC motor reversing (2%)
@@ -151,7 +149,7 @@ void setMotor(int speed, boolean reverse)
 ```
 
 1. Hvað gerir kóðinn?
-    - Svar:
+    - Svar: Þetta er kóðin til að stjórna stefnu sem mótorin fer
 1. L293D er með tvo +V pinna (8 and 16), útskýrðu þá.
-    - Svar:
+    - Svar: pinni 4, 5, 13 og 14 eru GND. pinnar 8 og 16  eru fyrir 5 volt. pinnar 3, 6, 14 og 11 eru fyrir Output en pinnar 2, 7, 15 og 10 eru fyrir innput og pinni 1 og 9 er On  Off
 
