@@ -16,9 +16,51 @@ Smelltu á Raw hér fyrir ofan og afritaðu svo textann í wiki síðuna þína 
 ## 4.2 Servo Motors (2%)
 
 - [Hlekkur á myndband - Sweep]()
-- [Hlekkur á kóða - Sweep]()
+```c
+#include <Servo.h>
+
+int servoPin = 9;
+Servo servo;
+int angle = 0;  // servo position in degrees
+
+void setup() {
+    servo.attach(servoPin);
+}
+
+void loop() {
+
+    // scan from 0 to 180 degrees
+    for(angle = 0; angle < 180; angle++) {
+        servo.write(angle);
+        delay(15);
+    }
+    
+    // now scan back from 180 to 0 degrees
+    for(angle = 180; angle > 0; angle--) {
+        servo.write(angle);
+        delay(15);
+    }
+}
+```
+
 - [Hlekkur á myndband - Potentiometer]()
-- [Hlekkur á kóða - Potentiometer]()
+```c
+#include <Servo.h>
+
+int potPin = 0;
+int servoPin = 9;
+Servo servo;
+
+void setup() {
+    servo.attach(servoPin);
+}
+
+void loop() {
+    int reading = analogRead(potPin);
+    int angle = map(reading, 0, 1023, 0, 180);
+    servo.write(angle);
+}
+```
 
 1. Afhverju er heppilegt að nota rafþéttir með servo motor?
     - Svar:
@@ -30,7 +72,31 @@ Smelltu á Raw hér fyrir ofan og afritaðu svo textann í wiki síðuna þína 
 ## 4.3. DC Motors (1%)
 
 - [Hlekkur á myndband]()
-- [Hlekkur á kóða]()
+```c
+
+int motorPin = 5;
+ 
+void setup() 
+{ 
+  pinMode(motorPin, OUTPUT);
+  Serial.begin(9600);
+  while (! Serial);
+  Serial.println("Speed 0 to 255");
+} 
+ 
+ 
+void loop() 
+{ 
+  if (Serial.available())
+  {
+    int speed = Serial.parseInt();
+    if (speed >= 0 && speed <= 255)
+    {
+      analogWrite(motorPin, speed);
+    }
+  }
+}
+```
 
 1. Afhverju þurfum við að nota PWM pinna til að stýra DC mótor?
    - Svar:
@@ -54,7 +120,35 @@ Smelltu á Raw hér fyrir ofan og afritaðu svo textann í wiki síðuna þína 
 
 [Hlekkur á myndband]()
 
-[Hlekkur á kóða]()
+```c
+int enablePin = 11;
+int in1Pin = 10;
+int in2Pin = 9;
+int switchPin = 7;
+int potPin = 0;
+
+void setup()
+{
+  pinMode(in1Pin, OUTPUT);
+  pinMode(in2Pin, OUTPUT);
+  pinMode(enablePin, OUTPUT);
+  pinMode(switchPin, INPUT_PULLUP);
+}
+
+void loop()
+{
+  int speed = analogRead(potPin) / 4;
+  boolean reverse = digitalRead(switchPin);
+  setMotor(speed, reverse);
+}
+
+void setMotor(int speed, boolean reverse)
+{
+  analogWrite(enablePin, speed);
+  digitalWrite(in1Pin, ! reverse);
+  digitalWrite(in2Pin, reverse);
+}
+```
 
 1. Hvað gerir kóðinn?
     - Svar:
