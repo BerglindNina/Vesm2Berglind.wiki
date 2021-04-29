@@ -15,7 +15,6 @@ Smelltu á Raw hér fyrir ofan og afritaðu svo textann í wiki síðuna þína 
 
 ## 4.2 Servo Motors (2%)
 
-- [Hlekkur á myndband - Sweep]()
 ```c
 #include <Servo.h>
 
@@ -43,7 +42,6 @@ void loop() {
 }
 ```
 
-- [Hlekkur á myndband - Potentiometer]()
 ```c
 #include <Servo.h>
 
@@ -116,7 +114,6 @@ void loop()
 
 ## 4.5. DC motor reversing (2%)
 
-[Hlekkur á myndband]()
 
 ```c
 int enablePin = 11;
