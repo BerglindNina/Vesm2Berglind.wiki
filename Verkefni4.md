@@ -150,3 +150,5 @@ void setMotor(int speed, boolean reverse)
 1. L293D er með tvo +V pinna (8 and 16), útskýrðu þá.
     - Svar: pinni 4, 5, 13 og 14 eru GND. pinnar 8 og 16  eru fyrir 5 volt. pinnar 3, 6, 14 og 11 eru fyrir Output en pinnar 2, 7, 15 og 10 eru fyrir innput og pinni 1 og 9 er On  Off
 
+https://github.com/BerglindNina/Vor2021
+Þetta er slóðin að myndonum því ég var í smá tæknilegum erfileikum með að birta þær
